@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Premium Developer Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div id="particles"></div>
+
+    <header class="header" id="header">
+        <div class="container nav">
+            <a href="#" class="logo">Dev<span>Pro</span></a>
+
+            <nav class="nav-menu" id="navMenu">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#certificates">Certificates</a>
+                <a href="#testimonials">Testimonials</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button id="themeToggle" class="icon-btn">🌙</button>
+                <a href="#" class="cv-btn" id="downloadCv">Download CV</a>
+                <button class="menu-btn" id="menuBtn">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero container" id="home">
+        <div class="hero-text">
+            <p class="tag">AVAILABLE FOR WORK</p>
+            <h1>Hello, I'm <span>Your Name</span></h1>
+            <h2>I’m a <span id="typing"></span></h2>
+            <p class="hero-desc">
+                I create high-quality, professional, dynamic web experiences with clean code,
+                strong UI/UX, and scalable architecture for modern businesses.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="primary-btn">View Projects</a>
+                <a href="#contact" class="secondary-btn">Hire Me</a>
+            </div>
+
+            <div class="hero-socials">
+                <a href="#">GitHub</a>
+                <a href="#">LinkedIn</a>
+                <a href="#">Twitter</a>
+            </div>
+        </div>
+
+        <div class="hero-card glass">
+            <img src="https://via.placeholder.com/260" alt="Profile" />
+            <h3>Full Stack Developer</h3>
+            <p>HTML • CSS • JavaScript • React • Node.js</p>
+            <div class="hero-mini-stats">
+                <div><strong>4+</strong><span>Years</span></div>
+                <div><strong>30+</strong><span>Projects</span></div>
+                <div><strong>20+</strong><span>Clients</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="about container" id="about">
+        <div class="section-head">
+            <p>ABOUT ME</p>
+            <h2>Professional Developer With Premium Quality Work</h2>
+        </div>
+        <div class="about-grid">
+            <div class="glass about-card">
+                <h3>Who I Am</h3>
+                <p>
+                    I’m a developer focused on building elegant, high-performance, and responsive
+                    web applications. My passion is transforming ideas into polished digital products.
+                </p>
+            </div>
+            <div class="glass about-card">
+                <h3>What I Do</h3>
+                <ul>
+                    <li>Frontend Development</li>
+                    <li>Full Stack Applications</li>
+                    <li>API Integration</li>
+                    <li>Responsive UI/UX Design</li>
+                    <li>Performance Optimization</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="skills container" id="skills">
+        <div class="section-head">
+            <p>MY SKILLS</p>
+            <h2>Technologies I Work With</h2>
+        </div>
+        <div class="skills-grid">
+            <div class="glass skill-box">
+                <div class="skill-title"><span>HTML</span><span>95%</span></div>
+                <div class="progress"><span data-width="95%"></span></div>
+            </div>
+            <div class="glass skill-box">
+                <div class="skill-title"><span>CSS</span><span>92%</span></div>
+                <div class="progress"><span data-width="92%"></span></div>
+            </div>
+            <div class="glass skill-box">
+                <div class="skill-title"><span>JavaScript</span><span>90%</span></div>
+                <div class="progress"><span data-width="90%"></span></div>
+            </div>
+            <div class="glass skill-box">
+                <div class="skill-title"><span>React</span><span>85%</span></div>
+                <div class="progress"><span data-width="85%"></span></div>
+            </div>
+            <div class="glass skill-box">
+                <div class="skill-title"><span>Node.js</span><span>82%</span></div>
+                <div class="progress"><span data-width="82%"></span></div>
+            </div>
+            <div class="glass skill-box">
+                <div class="skill-title"><span>MongoDB</span><span>78%</span></div>
+                <div class="progress"><span data-width="78%"></span></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="projects container" id="projects">
+        <div class="section-head">
+            <p>PORTFOLIO</p>
+            <h2>Featured Projects</h2>
+        </div>
+
+        <div class="filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="frontend">Frontend</button>
+            <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+            <button class="filter-btn" data-filter="uiux">UI/UX</button>
+        </div>
+
+        <div class="project-grid">
+            <div class="glass project-card" data-category="frontend">
+                <div class="project-image">Project 1</div>
+                <h3>Modern Landing Page</h3>
+                <p>Responsive landing page with animation and conversion-friendly sections.</p>
+                <button class="primary-btn open-modal" data-title="Modern Landing Page" data-desc="A premium responsive landing page built with modern sections, animation, and polished styling." data-tech="HTML, CSS, JavaScript">Details</button>
+            </div>
+
+            <div class="glass project-card" data-category="fullstack">
+                <div class="project-image">Project 2</div>
+                <h3>E-Commerce Platform</h3>
+                <p>Full stack store with products, cart, auth, and database integration.</p>
+                <button class="primary-btn open-modal" data-title="E-Commerce Platform" data-desc="A complete e-commerce system with authentication, product management, and order flow." data-tech="React, Node.js, MongoDB">Details</button>
+            </div>
+
+            <div class="glass project-card" data-category="uiux">
+                <div class="project-image">Project 3</div>
+                <h3>Dashboard UI Kit</h3>
+                <p>Professional admin dashboard interface for analytics and management.</p>
+                <button class="primary-btn open-modal" data-title="Dashboard UI Kit" data-desc="Premium dashboard design system with cards, charts, and admin layouts." data-tech="Figma, UI/UX">Details</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="github container">
+        <div class="section-head">
+            <p>GITHUB STATS</p>
+            <h2>Development Highlights</h2>
+        </div>
+        <div class="github-grid">
+            <div class="glass stat-card">
+                <h3>120+</h3>
+                <p>Repositories</p>
+            </div>
+            <div class="glass stat-card">
+                <h3>1500+</h3>
+                <p>Contributions</p>
+            </div>
+            <div class="glass stat-card">
+                <h3>40+</h3>
+                <p>Open Source PRs</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="certificates container" id="certificates">
+        <div class="section-head">
+            <p>CERTIFICATES</p>
+            <h2>Achievements & Certifications</h2>
+        </div>
+        <div class="certificate-grid">
+            <div class="glass cert-card">
+                <h3>Frontend Development</h3>
+                <p>Certified in modern frontend technologies and responsive development.</p>
+            </div>
+            <div class="glass cert-card">
+                <h3>JavaScript Mastery</h3>
+                <p>Advanced JavaScript concepts, DOM, ES6+, async programming.</p>
+            </div>
+            <div class="glass cert-card">
+                <h3>Full Stack Engineering</h3>
+                <p>Backend APIs, authentication, databases, and deployment workflows.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials container" id="testimonials">
+        <div class="section-head">
+            <p>TESTIMONIALS</p>
+            <h2>What Clients Say</h2>
+        </div>
+        <div class="testimonial-grid">
+            <div class="glass testimonial-card">
+                <p>"Outstanding work, very professional and delivered above expectations."</p>
+                <h4>- Client One</h4>
+            </div>
+            <div class="glass testimonial-card">
+                <p>"Clean code, beautiful design, and excellent communication throughout."</p>
+                <h4>- Client Two</h4>
+            </div>
+            <div class="glass testimonial-card">
+                <p>"One of the best developers I’ve worked with. Highly recommended."</p>
+                <h4>- Client Three</h4>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact container" id="contact">
+        <div class="section-head">
+            <p>CONTACT</p>
+            <h2>Let’s Build Something Great</h2>
+        </div>
+        <div class="contact-grid">
+            <div class="glass contact-info">
+                <h3>Get In Touch</h3>
+                <p>Email: your@email.com</p>
+                <p>Phone: +123456789</p>
+                <p>Location: Your City</p>
+            </div>
+            <form class="glass contact-form" id="contactForm">
+                <input type="text" placeholder="Your Name" required />
+                <input type="email" placeholder="Your Email" required />
+                <input type="text" placeholder="Subject" required />
+                <textarea rows="6" placeholder="Message" required></textarea>
+                <button class="primary-btn" type="submit">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>© 2026 Your Name. Premium Developer Portfolio.</p>
+    </footer>
+
+    <div class="modal" id="projectModal">
+        <div class="modal-content glass">
+            <button class="close-modal" id="closeModal">&times;</button>
+            <h3 id="modalTitle"></h3>
+            <p id="modalDesc"></p>
+            <p><strong>Tech Stack:</strong> <span id="modalTech"></span></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
