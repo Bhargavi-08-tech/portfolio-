@@ -1,5 +1,5 @@
 # portfolio-
-🎓 Student | Aspiring Full Stack Developer
+#🎓 Student | Aspiring Full Stack Developer
 
 💻 Passionate about Software Development and Web Technologies.
 
